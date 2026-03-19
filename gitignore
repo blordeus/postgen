@@ -1,0 +1,31 @@
+# Environment
+.env
+*.env
+
+# API key files
+secrets.txt
+
+# History file (stored locally per user)
+.postgen_history.json
+
+# Generated output files
+*.xlsx
+*.csv
+posts.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
